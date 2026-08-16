@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>江奕辰 — AI学习爱好者</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=Noto+Serif+SC:wght@300;500;700;900&family=JetBrains+Mono:wght@300;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 胶片颗粒遮罩 -->
+    <div class="film-grain" aria-hidden="true"></div>
+    <!-- 暗角 -->
+    <div class="vignette" aria-hidden="true"></div>
+    <!-- 扫描线 -->
+    <div class="scanlines" aria-hidden="true"></div>
+
+    <!-- 顶部电影黑边 -->
+    <div class="letterbox letterbox-top"></div>
+    <div class="letterbox letterbox-bottom"></div>
+
+    <!-- 片头字幕 -->
+    <div class="intro" id="intro">
+        <div class="intro-studio">A SELF-PORTRAIT PRODUCTION</div>
+        <div class="intro-presents">presents</div>
+        <div class="intro-title">江奕辰</div>
+        <div class="intro-sub">在人工智能的时代里，寻找属于自己的光</div>
+        <div class="intro-enter" id="introEnter">[ 点击进入 ]</div>
+    </div>
+
+    <!-- 顶部导航 -->
+    <nav class="nav" id="nav">
+        <div class="nav-brand">江奕辰<span class="nav-dot">.</span></div>
+        <ul class="nav-menu">
+            <li><a href="#about" class="nav-link">关于</a></li>
+            <li><a href="#skills" class="nav-link">技能</a></li>
+            <li><a href="#works" class="nav-link">作品</a></li>
+            <li><a href="#contact" class="nav-link">联系</a></li>
+        </ul>
+        <div class="nav-time" id="navTime">--:--</div>
+    </nav>
+
+    <!-- 英雄区 -->
+    <header class="hero" id="hero">
+        <div class="hero-bg" id="heroBg"></div>
+        <div class="hero-content">
+            <div class="hero-tag">EP.01 — 一个AI学习爱好者的独白</div>
+            <h1 class="hero-title">
+                <span class="hero-line">江奕辰</span>
+            </h1>
+            <div class="hero-role">AI · LEARNER · EXPLORER</div>
+            <p class="hero-quote" id="heroQuote">"我们不是在追逐机器，而是在镜子中重新认识自己。"</p>
+            <div class="hero-scroll">
+                <span>SCROLL</span>
+                <div class="scroll-line"></div>
+            </div>
+        </div>
+        <!-- 时间码 -->
+        <div class="timecode" id="timecode">00:00:00:00</div>
+    </header>
+
+    <!-- 关于 -->
+    <section class="section about" id="about">
+        <div class="section-index">01</div>
+        <div class="section-head">
+            <div class="section-label">ABOUT THE PROTAGONIST</div>
+            <h2 class="section-title">关于主角</h2>
+        </div>
+        <div class="about-grid">
+            <div class="about-poster reveal">
+                <div class="poster-frame">
+                    <div class="poster-inner">
+                        <div class="poster-text">
+                            <div class="poster-top">STARRING</div>
+                            <div class="poster-name">江奕辰</div>
+                            <div class="poster-mid">as</div>
+                            <div class="poster-role">An AI Learner</div>
+                            <div class="poster-bottom">"在代码与诗之间"</div>
+                        </div>
+                        <div class="poster-credit">A SELF-PORTRAIT · 2026</div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-text reveal">
+                <p class="about-lead">我是一个AI学习爱好者。</p>
+                <p>我相信人工智能不是冷冰冰的工具，而是人类思维的延伸。每一行代码、每一次训练、每一次对话，都是在与未来建立一种新的语言。</p>
+                <p>我享受从零到一的过程：从理解一个概念，到亲手把它实现出来；从一个模糊的灵感，到让它真正能跑起来。</p>
+                <p>这个主页，是我的电影，也是我的实验室。</p>
+                <div class="about-meta">
+                    <div><span class="meta-k">现居</span><span class="meta-v">中国</span></div>
+                    <div><span class="meta-k">身份</span><span class="meta-v">AI 学习爱好者</span></div>
+                    <div><span class="meta-k">状态</span><span class="meta-v">持续探索中</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能 -->
+    <section class="section skills" id="skills">
+        <div class="section-index">02</div>
+        <div class="section-head">
+            <div class="section-label">GEAR & CRAFT</div>
+            <h2 class="section-title">装备与技艺</h2>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-card reveal" style="--i:0">
+                <div class="skill-num">01</div>
+                <div class="skill-name">大语言模型</div>
+                <div class="skill-desc">Prompt设计 · RAG · Agent编排 · 微调实践</div>
+                <div class="skill-bar"><span style="--w:85%"></span></div>
+            </div>
+            <div class="skill-card reveal" style="--i:1">
+                <div class="skill-num">02</div>
+                <div class="skill-name">Python</div>
+                <div class="skill-desc">数据处理 · 模型调用 · 自动化脚本</div>
+                <div class="skill-bar"><span style="--w:80%"></span></div>
+            </div>
+            <div class="skill-card reveal" style="--i:2">
+                <div class="skill-num">03</div>
+                <div class="skill-name">前端开发</div>
+                <div class="skill-desc">HTML · CSS · JavaScript · 视觉表达</div>
+                <div class="skill-bar"><span style="--w:75%"></span></div>
+            </div>
+            <div class="skill-card reveal" style="--i:3">
+                <div class="skill-num">04</div>
+                <div class="skill-name">图像生成</div>
+                <div class="skill-desc">Stable Diffusion · ComfyUI · 提示词工程</div>
+                <div class="skill-bar"><span style="--w:70%"></span></div>
+            </div>
+            <div class="skill-card reveal" style="--i:4">
+                <div class="skill-num">05</div>
+                <div class="skill-name">学习与思考</div>
+                <div class="skill-desc">阅读 · 复盘 · 写作 · 把复杂讲简单</div>
+                <div class="skill-bar"><span style="--w:90%"></span></div>
+            </div>
+            <div class="skill-card reveal" style="--i:5">
+                <div class="skill-num">06</div>
+                <div class="skill-name">电影感审美</div>
+                <div class="skill-desc">构图 · 节奏 · 叙事 · 情绪</div>
+                <div class="skill-bar"><span style="--w:78%"></span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 作品 -->
+    <section class="section works" id="works">
+        <div class="section-index">03</div>
+        <div class="section-head">
+            <div class="section-label">FILMOGRAPHY</div>
+            <h2 class="section-title">作品年表</h2>
+        </div>
+        <div class="works-list">
+            <article class="work-item reveal">
+                <div class="work-year">2026</div>
+                <div class="work-body">
+                    <h3 class="work-title">个人主页 <span class="work-tag">WEB</span></h3>
+                    <p class="work-desc">一部以"电影感"为视觉语言的个人主页，用胶片颗粒、字幕字体与黑边构图，把自我介绍拍成一部短片。</p>
+                </div>
+                <div class="work-role">导演 / 编剧 / 主演</div>
+            </article>
+            <article class="work-item reveal">
+                <div class="work-year">2025</div>
+                <div class="work-body">
+                    <h3 class="work-title">AI 学习笔记 <span class="work-tag">NOTE</span></h3>
+                    <p class="work-desc">从 Transformer 原理到 Agent 实践的系列笔记，把抽象概念拆解成可动手的小实验。</p>
+                </div>
+                <div class="work-role">学习者 / 记录者</div>
+            </article>
+            <article class="work-item reveal">
+                <div class="work-year">2025</div>
+                <div class="work-body">
+                    <h3 class="work-title">提示词工坊 <span class="work-tag">PROMPT</span></h3>
+                    <p class="work-desc">围绕图像与文本生成的提示词实验集合，探索"如何把想法精确地交给机器"。</p>
+                </div>
+                <div class="work-role">实验者</div>
+            </article>
+            <article class="work-item reveal">
+                <div class="work-year">2024</div>
+                <div class="work-body">
+                    <h3 class="work-title">自动化小工具集 <span class="work-tag">SCRIPT</span></h3>
+                    <p class="work-desc">用 Python 把重复的日常交给脚本，让生活多一点留白。</p>
+                </div>
+                <div class="work-role">开发者</div>
+            </article>
+        </div>
+    </section>
+
+    <!-- 片尾 -->
+    <section class="section outro" id="contact">
+        <div class="outro-screen">
+            <div class="outroll reveal">
+                <div class="outro-line">导演</div>
+                <div class="outro-name">江奕辰</div>
+            </div>
+            <div class="outroll reveal">
+                <div class="outro-line">编剧</div>
+                <div class="outro-name">江奕辰</div>
+            </div>
+            <div class="outroll reveal">
+                <div class="outro-line">摄影 / 美术</div>
+                <div class="outro-name">江奕辰</div>
+            </div>
+            <div class="outroll reveal">
+                <div class="outro-line">主演</div>
+                <div class="outro-name">江奕辰 · 一个AI学习爱好者</div>
+            </div>
+            <div class="outroll reveal">
+                <div class="outro-line">特别鸣谢</div>
+                <div class="outro-name">每一个还在好奇的你</div>
+            </div>
+
+            <div class="outro-contact reveal">
+                <div class="contact-label">保持联系</div>
+                <div class="contact-links">
+                    <a href="mailto:jiangyichen@example.com" class="contact-link">Email</a>
+                    <a href="#" class="contact-link">GitHub</a>
+                    <a href="#" class="contact-link">知乎</a>
+                    <a href="#" class="contact-link">Bilibili</a>
+                </div>
+            </div>
+
+            <div class="outro-theend reveal">— 完 —</div>
+            <div class="outro-credit">A SELF-PORTRAIT PRODUCTION · MMXXVI</div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
